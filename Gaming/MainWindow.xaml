@@ -1,0 +1,26 @@
+﻿<Window x:Class="Gaming.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Gaming"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid Background="#FF5F43C3">
+        <Image Margin="330,89,72,27" Source="/photo/polotno_gaming.jpg" Stretch="Fill"/>
+        <Button Margin="162,54,492,320" x:Name="startGame">Start game</Button>
+        <TextBlock Margin="400,44,154,356" IsEnabled="False" FontFamily="Arial Black" FontSize="22" Background="#FFDFE02F">Первыми ходит X</TextBlock>
+        <TextBlock Margin="156,145,475,254" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock x:Name="lable2" Margin="506,148,248,252" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock x:Name="lable1" Margin="416,148,338,252" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock x:Name="lable5" Margin="506,228,248,172" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock x:Name="lable3" Margin="625,148,129,252" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock x:Name="lable6" Margin="625,231,129,169" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock x:Name="lable4" Margin="416,231,338,169" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock x:Name="lable7" Margin="416,313,338,87" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock x:Name="lable8" Margin="506,310,248,90" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock x:Name="lable9" Margin="625,313,129,87" FontFamily="Arial Black" FontSize="22" IsEnabled="False" Background="#FFB6F514"><Run Language="ru-ru"/></TextBlock>
+        <TextBlock Margin="209,9,72,405" IsEnabled="False" FontFamily="Bahnschrift SemiLight SemiCondensed" FontSize="14" Background="#FFDFE02F" TextAlignment="Center"><Run Text="Чтобы сделать ход, нажмите на зеленое поле"/><Run Language="ru-ru" Text=". По умолчанию первыми всегда ходит Х"/></TextBlock>
+        <Button Margin="162,215,492,159" x:Name="startGame_Копировать" Content="Clear label"/>
+    </Grid>
+</Window>
